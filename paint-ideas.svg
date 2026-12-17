@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300">
+ <defs>
+  <linearGradient id="wing" x1="0" y1="0" x2="0.85" y2="1">
+   <stop stop-color="#8550ec"/><stop offset=".52" stop-color="#ff4aab"/><stop offset="1" stop-color="#ffd84d"/>
+  </linearGradient>
+  <path id="shine" d="M0-17Q3-3 14 0 3 3 0 17-3 3-14 0-3-3 0-17Z" fill="white"/>
+  <g id="portrait" stroke-linejoin="round" stroke-linecap="round">
+   <g fill="#fff" opacity=".94">
+    <use href="#shine" x="44" y="127"/><use href="#shine" x="311" y="218"/>
+    <circle cx="27" cy="199" r="5"/><circle cx="320" cy="139" r="4"/><circle cx="82" cy="259" r="5"/>
+    <path d="m290 256 9 9m-24-4 4 12M55 173l-13-6m13 18-13 5" stroke="white" stroke-width="5"/>
+   </g>
+   <path d="M69 310q10-50 88-61h46q80 10 88 61" fill="#f44887" stroke="#362243" stroke-width="5"/>
+   <path d="M98 279q15 7 18 24m146-24q-15 7-18 24" stroke="#bb2c73" stroke-width="5" fill="none"/>
+   <path d="M145 254q36 66 70 0" fill="white" stroke="#362243" stroke-width="4"/>
+   <path d="M158 225v32q22 32 44 0v-32" fill="#c8774d" stroke="#362243" stroke-width="4"/>
+   <g id="bun">
+    <path d="M79 103Q47 101 47 76 26 58 45 43 42 23 65 22 76 5 95 17 114 9 123 31 142 42 129 62Z" fill="#372240" stroke="#30203b" stroke-width="4"/>
+    <path d="M52 54q1-13 16-12 2-13 16-12M60 75q-4-8 4-14" stroke="#594061" stroke-width="6" fill="none"/>
+    <path d="M77 95q3-28 40-39" stroke="#ffd851" stroke-width="14" fill="none"/>
+   </g>
+   <use href="#bun" transform="translate(360 0) scale(-1 1)"/>
+   <path d="M83 168Q58 127 80 92q7-31 38-37 17-24 48-18 25-14 54 5 38-1 52 40 33 29 4 88" fill="#372240" stroke="#30203b" stroke-width="5"/>
+   <g fill="#e59b70" stroke="#372240" stroke-width="4.5">
+    <ellipse cx="91" cy="180" rx="23" ry="24"/><ellipse cx="269" cy="180" rx="23" ry="24"/>
+    <path d="M88 164Q82 76 180 69q96 5 92 95c10 59-42 96-92 96s-102-37-92-96Z"/>
+   </g>
+   <path d="M78 180q2-9 10-5m194 5q-2-9-10-5" fill="none" stroke="#ae5947" stroke-width="4"/>
+   <path d="M83 152Q67 98 110 72t83-22q77 0 82 89-22-9-30-42-31 4-53-23-31 35-65 27-10 23-28 22Z" fill="#372240"/>
+   <path d="M117 78q9-11 30-9 6-12 24-12M220 64q15-1 25 13" fill="none" stroke="#56405e" stroke-width="6"/>
+   <g fill="#ef7969" opacity=".65"><ellipse cx="119" cy="196" rx="21" ry="11"/><ellipse cx="241" cy="196" rx="21" ry="11"/></g>
+  </g>
+  <g id="smile" fill="#37203b" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M127 169q12-19 28 0m50 0q15-19 28 0" fill="none" stroke="#37203b" stroke-width="6"/>
+   <path d="M175 183q-6 10 8 9" fill="none" stroke="#af5746" stroke-width="4"/>
+   <path d="M148 206q33 9 64 0-5 31-32 31-25 0-32-31Z" stroke="#37203b" stroke-width="4"/>
+   <path d="M152 209q29 8 56 0l-4 8q-25 5-48 0Z" fill="white"/>
+   <path d="M165 231q15-12 30 0-14 9-30 0" fill="#ff7389"/>
+  </g>
+  <g id="wings" stroke-linejoin="round">
+   <path d="M178 158C149 118 102 101 99 121Q93 149 109 162c-30 22 17 61 53 25l11-15q-30 10-52-4c4-22 27-26 57-10Z" fill="url(#wing)" stroke="#56238c" stroke-width="4"/>
+   <path d="M162 147q-20-6-36-19 6 12 18 16-22-8-36-3 10 1 17 8m30 32q-28 5-39 0 14 8 20 7l-9 9" fill="#51247e"/>
+   <path d="M162 144q-28-25-49-25M142 192q10-4 17-11" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+   <g fill="white"><circle cx="108" cy="129" r="4"/><circle cx="110" cy="151" r="3"/><circle cx="114" cy="183" r="3"/><circle cx="120" cy="191" r="2"/><circle cx="149" cy="127" r="2.8"/></g>
+   <path d="M179 147q-4-24-17-22-9 3 0 9" fill="none" stroke="#56238c" stroke-width="3"/>
+  </g>
+  <g id="stripe" fill="#442337">
+   <path d="M99 135q28 6 43 22-37-16-43-12Zm-3 20 26 10-25-1Zm4 24q13-7 27-3l-23 12Zm9 20q8-9 25-13l-17 23Zm26-86q27 9 27 28-6-11-36-22Z"/>
+   <path d="M126 146q24-26 43 17-24-16-43-17Z" fill="#fff3ce"/>
+   <path d="M177 196q-29-19-43 9-3 19 19 18l24-18Z" fill="white"/>
+   <circle cx="149" cy="200" r="2.3"/><circle cx="158" cy="203" r="2.3"/><circle cx="143" cy="207" r="2"/>
+   <path d="M139 204q-12-5-26 0m26 6-21 5m23 0-13 9" stroke="#442337" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  </g>
+ </defs>
+ <symbol id="butterfly" viewBox="0 0 360 300">
+  <rect width="360" height="300" fill="#96e9df"/>
+  <use href="#portrait"/><use href="#wings"/><use href="#wings" transform="translate(360 0) scale(-1 1)"/>
+  <path d="M180 143q9 5 0 34-9-29 0-34" fill="#56238c"/>
+  <circle cx="180" cy="143" r="5" fill="#6531a2"/>
+  <use href="#shine" transform="translate(180 118) scale(.7)"/>
+  <use href="#smile"/>
+ </symbol>
+ <symbol id="rainbow" viewBox="0 0 360 300">
+  <rect width="360" height="300" fill="#ffd977"/>
+  <use href="#portrait"/><use href="#smile"/>
+  <g stroke-linecap="round" fill="none">
+   <path d="M208 196Q231 191 242 173Q257 149 254 131" stroke="#f34a82" stroke-width="18"/>
+   <path d="M213 200Q260 184 259 133" stroke="#ffc937" stroke-width="15"/>
+   <path d="M214 203Q262 188 262 135" stroke="#0cbfa8" stroke-width="10"/>
+   <path d="M215 206Q265 193 265 136" stroke="#7b54c7" stroke-width="5"/>
+   <path d="M118 139q12-10 31-4m59 0q19-6 27 3" stroke="#47263e" stroke-width="5"/>
+  </g>
+  <path d="M205 202c-10-1-9-14-1-14 3-14 20-11 20 2 9-1 12 11 1 12Z" fill="white"/>
+  <use href="#shine" transform="translate(233 128) scale(.58)"/><use href="#shine" transform="translate(246 209) scale(.56)"/>
+  <g fill="white"><circle cx="246" cy="112" r="3"/><circle cx="264" cy="180" r="3"/><circle cx="234" cy="215" r="2"/></g>
+ </symbol>
+ <symbol id="tiger" viewBox="0 0 360 300">
+  <rect width="360" height="300" fill="#ffb4ca"/>
+  <use href="#portrait"/>
+  <path d="M98 137Q103 115 140 111l40-15 40 15q40 6 42 26c20 57-34 86-52 83l-30-16-30 16c-26 4-70-39-52-83Z" fill="#ff9838"/>
+  <path d="M170 103h20l-10 40Z" fill="#442337"/>
+  <use href="#stripe"/><use href="#stripe" transform="translate(360 0) scale(-1 1)"/>
+  <use href="#smile"/><path d="M165 183q15-8 30 0-7 14-15 14t-15-14Z" fill="#442337"/>
+  <path d="M180 194v14" stroke="#442337" stroke-width="4"/>
+ </symbol>
+</svg>
